@@ -246,7 +246,7 @@
 # life + opposite
 * death
 
-# universe + time
+# universe + time, universe + philosophy
 * expansion
 
 # universe + death
