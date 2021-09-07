@@ -143,7 +143,7 @@
 # sapling + sapling
 * tree growth
 
-# tree growth + tree growth, seed + time
+# tree growth + tree growth, seed + time, seed + big, plant + big
 * tree
 
 # blade + tree
