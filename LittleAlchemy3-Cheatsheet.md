@@ -23,7 +23,7 @@
 * obsidian
 * steam
 
-# fire + fire
+# fire + fire, air + energy
 * heat
 
 # sun + land
